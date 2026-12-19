@@ -1,0 +1,2019 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fathima Noora MP — 2026 Achievements & Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #fff5f8;
+      --bg-surface: rgba(255, 255, 255, 0.84);
+      --bg-surface-solid: #ffffff;
+      --bg-soft: #ffe8f0;
+      --bg-pill: #ffd6e6;
+      --text-main: #3b0d23;
+      --text-muted: #7a425c;
+      --text-soft: #9d637f;
+      --accent: #e11d74;
+      --accent-hover: #be185d;
+      --accent-light: #f472b6;
+      --accent-glow: rgba(225, 29, 116, 0.22);
+      --border: rgba(225, 29, 116, 0.16);
+      --border-strong: rgba(225, 29, 116, 0.35);
+      --shadow-sm: 0 6px 20px rgba(157, 23, 77, 0.06);
+      --shadow-md: 0 14px 36px rgba(157, 23, 77, 0.11);
+      --shadow-lg: 0 24px 55px rgba(131, 24, 67, 0.16);
+      --gradient-hero: linear-gradient(135deg, #db2777 0%, #ec4899 50%, #f43f5e 100%);
+      --gradient-card-2026: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(255, 235, 243, 0.95));
+      --nav-bg: rgba(255, 245, 248, 0.82);
+    }
+
+    [data-theme="dark"] {
+      --bg-page: #190710;
+      --bg-surface: rgba(42, 14, 29, 0.84);
+      --bg-surface-solid: #2a0e1d;
+      --bg-soft: #3a1428;
+      --bg-pill: #4d1a35;
+      --text-main: #ffeef5;
+      --text-muted: #e5b3c9;
+      --text-soft: #c484a1;
+      --accent: #f472b6;
+      --accent-hover: #f9a8d4;
+      --accent-light: #ec4899;
+      --accent-glow: rgba(244, 114, 182, 0.28);
+      --border: rgba(244, 114, 182, 0.2);
+      --border-strong: rgba(244, 114, 182, 0.48);
+      --shadow-sm: 0 6px 20px rgba(0, 0, 0, 0.32);
+      --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.42);
+      --shadow-lg: 0 24px 55px rgba(0, 0, 0, 0.56);
+      --gradient-hero: linear-gradient(135deg, #f472b6 0%, #ec4899 50%, #fb7185 100%);
+      --gradient-card-2026: linear-gradient(135deg, rgba(54, 18, 37, 0.95), rgba(74, 22, 50, 0.95));
+      --nav-bg: rgba(25, 7, 16, 0.82);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.6;
+      overflow-x: hidden;
+      transition: background-color 0.35s ease, color 0.35s ease;
+    }
+
+    /* Ambient Pink Orbs */
+    .bg-orbs {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: -1;
+      overflow: hidden;
+    }
+
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(85px);
+      opacity: 0.45;
+      animation: floatOrb 18s ease-in-out infinite alternate;
+    }
+
+    .orb-1 {
+      width: 440px;
+      height: 440px;
+      background: #f9a8d4;
+      top: -100px;
+      right: -80px;
+    }
+
+    .orb-2 {
+      width: 380px;
+      height: 380px;
+      background: #fda4af;
+      bottom: 8%;
+      left: -100px;
+      animation-delay: -6s;
+    }
+
+    .orb-3 {
+      width: 300px;
+      height: 300px;
+      background: #f472b6;
+      top: 48%;
+      right: 12%;
+      opacity: 0.25;
+      animation-delay: -11s;
+    }
+
+    [data-theme="dark"] .orb {
+      opacity: 0.18;
+    }
+
+    @keyframes floatOrb {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(35px, -30px) scale(1.08); }
+    }
+
+    /* Scroll Progress */
+    #scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3.5px;
+      width: 0%;
+      background: var(--gradient-hero);
+      z-index: 1000;
+      transition: width 0.1s linear;
+    }
+
+    /* Sticky Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      background: var(--nav-bg);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-container {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--text-main);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      white-space: nowrap;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--gradient-hero);
+      box-shadow: 0 0 12px var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      font-weight: 600;
+      padding: 0.45rem 0.78rem;
+      border-radius: 999px;
+      transition: all 0.22s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--accent);
+      background: var(--bg-soft);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .icon-btn {
+      border: 1px solid var(--border);
+      background: var(--bg-surface);
+      color: var(--text-main);
+      padding: 0.48rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: all 0.22s ease;
+      font-family: inherit;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .menu-toggle {
+      display: none;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 4.5rem 0 3rem;
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.45rem 1rem;
+      border-radius: 999px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border-strong);
+      color: var(--accent);
+      font-size: 0.83rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      margin-bottom: 1.25rem;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      animation: pulse 1.8s infinite;
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 var(--accent-glow); }
+      70% { box-shadow: 0 0 0 10px rgba(225, 29, 116, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(225, 29, 116, 0); }
+    }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.8rem, 5.5vw, 4.4rem);
+      line-height: 1.05;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .gradient-text {
+      background: var(--gradient-hero);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 1.12rem;
+      color: var(--text-muted);
+      max-width: 580px;
+      margin-bottom: 1.8rem;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      align-items: center;
+    }
+
+    .btn-primary {
+      background: var(--gradient-hero);
+      color: #ffffff;
+      border: none;
+      padding: 0.85rem 1.55rem;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      box-shadow: 0 10px 25px var(--accent-glow);
+      transition: all 0.25s ease;
+      font-family: inherit;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px var(--accent-glow);
+    }
+
+    .btn-secondary {
+      background: var(--bg-surface);
+      color: var(--text-main);
+      border: 1px solid var(--border-strong);
+      padding: 0.83rem 1.45rem;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: all 0.25s ease;
+      font-family: inherit;
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg-soft);
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    /* Hero 2026 Spotlight Card */
+    .spotlight-box {
+      background: var(--gradient-card-2026);
+      border: 1px solid var(--border-strong);
+      border-radius: 26px;
+      padding: 1.75rem;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .spotlight-box::after {
+      content: "2026";
+      position: absolute;
+      top: -14px;
+      right: 12px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 5.5rem;
+      font-weight: 700;
+      color: var(--accent);
+      opacity: 0.08;
+      pointer-events: none;
+    }
+
+    .spotlight-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.15rem;
+    }
+
+    .spotlight-title {
+      font-size: 0.9rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+
+    .spotlight-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+
+    .spotlight-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.8rem;
+      padding: 0.72rem 0.9rem;
+      border-radius: 14px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      transition: transform 0.2s ease;
+    }
+
+    .spotlight-item:hover {
+      transform: translateX(4px);
+      border-color: var(--accent);
+    }
+
+    .spotlight-date {
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: #fff;
+      background: var(--gradient-hero);
+      padding: 0.22rem 0.55rem;
+      border-radius: 8px;
+      white-space: nowrap;
+      margin-top: 2px;
+    }
+
+    .spotlight-item h4 {
+      font-size: 0.88rem;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .spotlight-item p {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* Stats Strip */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 1rem;
+      margin: 2.5rem 0 3.2rem;
+    }
+
+    .stat-card {
+      background: var(--bg-surface);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 1.25rem 1rem;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.28s ease;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--accent);
+      box-shadow: var(--shadow-md);
+    }
+
+    .stat-value {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.15rem;
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--accent);
+      margin-bottom: 0.3rem;
+    }
+
+    .stat-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      line-height: 1.35;
+    }
+
+    /* Interactive Control Bar */
+    .controls-bar {
+      background: var(--bg-surface);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 1.2rem 1.35rem;
+      margin-bottom: 2.5rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .controls-top {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1;
+      min-width: 240px;
+    }
+
+    .search-wrap input {
+      width: 100%;
+      padding: 0.72rem 1rem 0.72rem 2.55rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-page);
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .search-wrap input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 4px var(--accent-glow);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 0.95rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--accent);
+      font-size: 0.95rem;
+    }
+
+    .toggle-2026 {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--bg-soft);
+      border: 1px solid var(--border-strong);
+      padding: 0.55rem 1rem;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-main);
+      transition: all 0.22s ease;
+      user-select: none;
+    }
+
+    .toggle-2026.active {
+      background: var(--gradient-hero);
+      color: #fff;
+      border-color: transparent;
+      box-shadow: 0 6px 18px var(--accent-glow);
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .filter-pill {
+      border: 1px solid var(--border);
+      background: var(--bg-page);
+      color: var(--text-muted);
+      padding: 0.45rem 0.92rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      font-family: inherit;
+    }
+
+    .filter-pill:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .filter-pill.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    /* 2026 Timeline Ribbon */
+    .timeline-section {
+      margin-bottom: 3.5rem;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.4rem;
+      flex-wrap: wrap;
+    }
+
+    .section-title-group {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .section-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border-strong);
+      display: grid;
+      place-items: center;
+      font-size: 1.2rem;
+      color: var(--accent);
+    }
+
+    .section-head h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    .section-sub {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .timeline-track {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1rem;
+    }
+
+    .timeline-node {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--accent);
+      border-radius: 18px;
+      padding: 1.1rem;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .timeline-node:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--accent);
+    }
+
+    .timeline-month {
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 0.35rem;
+    }
+
+    .timeline-node h4 {
+      font-size: 0.94rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+      line-height: 1.3;
+    }
+
+    .timeline-node p {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Portfolio Sections & Cards */
+    .category-section {
+      margin-bottom: 3.4rem;
+      scroll-margin-top: 84px;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 1.15rem;
+    }
+
+    .card {
+      background: var(--bg-surface);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 1.35rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.9rem;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition: all 0.26s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: var(--accent);
+      box-shadow: var(--shadow-md);
+    }
+
+    .card.is-2026 {
+      background: var(--gradient-card-2026);
+      border-color: var(--border-strong);
+    }
+
+    .card.is-2026::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3.5px;
+      background: var(--gradient-hero);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      align-items: center;
+    }
+
+    .badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.22rem 0.62rem;
+      border-radius: 999px;
+      background: var(--bg-soft);
+      color: var(--accent);
+      border: 1px solid var(--border);
+    }
+
+    .badge-2026 {
+      background: var(--gradient-hero);
+      color: #ffffff;
+      border: none;
+      box-shadow: 0 3px 10px var(--accent-glow);
+    }
+
+    .card h3 {
+      font-size: 1.07rem;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--text-main);
+    }
+
+    .card-org {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .card-desc {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 0.7rem;
+      border-top: 1px dashed var(--border);
+      font-size: 0.78rem;
+      color: var(--text-soft);
+      font-weight: 600;
+    }
+
+    .card-action {
+      color: var(--accent);
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+
+    /* GitHub Banner inside Projects */
+    .github-banner {
+      background: var(--bg-soft);
+      border: 1px solid var(--border-strong);
+      border-radius: 18px;
+      padding: 1rem 1.35rem;
+      margin-bottom: 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .github-banner p {
+      font-weight: 600;
+      font-size: 0.94rem;
+    }
+
+    .github-link {
+      color: #fff;
+      background: var(--gradient-hero);
+      padding: 0.55rem 1.1rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      transition: transform 0.2s ease;
+    }
+
+    .github-link:hover {
+      transform: translateY(-2px);
+    }
+
+    /* Empty State */
+    .empty-state {
+      display: none;
+      text-align: center;
+      padding: 3.5rem 1.5rem;
+      background: var(--bg-surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: 24px;
+      margin-bottom: 3rem;
+    }
+
+    .empty-state h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.9rem;
+      margin-bottom: 0.4rem;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(34, 6, 20, 0.62);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.2rem;
+      z-index: 1100;
+      animation: fadeIn 0.2s ease;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .modal {
+      background: var(--bg-surface-solid);
+      border: 1px solid var(--border-strong);
+      border-radius: 26px;
+      max-width: 560px;
+      width: 100%;
+      padding: 2rem;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 1.15rem;
+      right: 1.15rem;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--bg-soft);
+      color: var(--text-main);
+      font-size: 1.1rem;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      transition: all 0.2s ease;
+    }
+
+    .modal-close:hover {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .modal h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.95rem;
+      line-height: 1.15;
+      margin: 0.6rem 0 0.5rem;
+    }
+
+    .modal-meta {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+
+    .modal-body {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 1.4rem;
+    }
+
+    .verification-box {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1rem;
+      font-size: 0.85rem;
+      color: var(--text-main);
+      margin-bottom: 1.2rem;
+    }
+
+    textarea.request-preview {
+      width: 100%;
+      min-height: 110px;
+      border-radius: 14px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-page);
+      color: var(--text-main);
+      padding: 0.85rem;
+      font-family: inherit;
+      font-size: 0.85rem;
+      margin: 0.75rem 0 1rem;
+      resize: vertical;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--bg-surface);
+      padding: 2.5rem 0;
+      margin-top: 3rem;
+      text-align: center;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .footer-note {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    /* Back to Top */
+    #back-to-top {
+      position: fixed;
+      bottom: 1.4rem;
+      right: 1.4rem;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: none;
+      background: var(--gradient-hero);
+      color: #fff;
+      font-size: 1.15rem;
+      cursor: pointer;
+      box-shadow: 0 8px 22px var(--accent-glow);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 800;
+    }
+
+    #back-to-top.visible {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    /* Reveal Animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+
+    .reveal.in-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+      .stats-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--bg-surface-solid);
+        border-bottom: 1px solid var(--border);
+        padding: 1rem 1.5rem;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .nav-links.open {
+        display: flex;
+      }
+      .menu-toggle {
+        display: inline-flex;
+      }
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .cards-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="scroll-progress"></div>
+
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        Fathima Noora MP
+      </a>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#recognition">Recognition</a>
+        <a href="#cyber">Cybersecurity</a>
+        <a href="#ai">AI &amp; Data</a>
+        <a href="#global">Global Learning</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#academics">Academics</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" title="Switch Pink Theme">
+          <span id="theme-icon">🌙</span>
+          <span id="theme-label">Velvet</span>
+        </button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top" class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            Achievements &amp; Certifications · 2026
+          </div>
+          <h1>
+            Fathima Noora MP<br />
+            <span class="gradient-text">Cybersecurity, AI &amp; Data</span>
+          </h1>
+          <p class="hero-subtitle">
+            An interactive showcase of 2026 milestones—from placing <strong>2nd in IIT Madras Saavan Cyber CTF v2</strong> and winning the <strong>Herbalife Scholarship</strong>, to earning <strong>15+ certificates</strong> across AI, Cybersecurity, UN sustainability programs, and building <strong>5+ projects</strong> including an ISRO collaboration.
+          </p>
+          <div class="hero-cta">
+            <a href="#timeline-2026" class="btn-primary">✨ Explore 2026 Highlights</a>
+            <button class="btn-secondary" id="open-verify-btn">📩 Request Verification</button>
+          </div>
+        </div>
+
+        <!-- 2026 Spotlight Panel -->
+        <aside class="spotlight-box" aria-label="2026 Top Highlights">
+          <div class="spotlight-header">
+            <span class="spotlight-title">🌸 2026 Standout Milestones</span>
+            <span class="badge badge-2026">2026</span>
+          </div>
+          <div class="spotlight-list">
+            <div class="spotlight-item">
+              <span class="spotlight-date">19 Dec 2026</span>
+              <div>
+                <h4>Ethical Hacking: Vulnerability Analysis</h4>
+                <p>LinkedIn Learning · 1 h 38 min · VAPT</p>
+              </div>
+            </div>
+            <div class="spotlight-item">
+              <span class="spotlight-date">17 Sep 2026</span>
+              <div>
+                <h4>Herbalife Scholarship — IIT Madras BS</h4>
+                <p>Data Science and Applications qualifier fee refund</p>
+              </div>
+            </div>
+            <div class="spotlight-item">
+              <span class="spotlight-date">Saavan '26</span>
+              <div>
+                <h4>2nd Place, Cyber CTF Challenge (v2)</h4>
+                <p>IIT Madras BS Degree Program · Paradox</p>
+              </div>
+            </div>
+            <div class="spotlight-item">
+              <span class="spotlight-date">Aug 2026</span>
+              <div>
+                <h4>UNU-IAS Net Zero 101 &amp; UN Women</h4>
+                <p>Global Sustainability &amp; Gender Equality Certs</p>
+              </div>
+            </div>
+            <div class="spotlight-item">
+              <span class="spotlight-date">May 2026</span>
+              <div>
+                <h4>Google AI Professional Certificate</h4>
+                <p>7 courses · Content, Planning &amp; Data Analysis</p>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Key Metrics -->
+      <div class="stats-grid reveal">
+        <div class="stat-card">
+          <div class="stat-value" data-count="2" data-suffix="nd">2nd</div>
+          <div class="stat-label">Cyber CTF v2, IIT Madras Saavan</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" data-count="1320">1320</div>
+          <div class="stat-label">SAT, first attempt (720 Math)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" data-decimal="7.0">7.0</div>
+          <div class="stat-label">IELTS band (8.5 Listening)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" data-count="15" data-suffix="+">15+</div>
+          <div class="stat-label">Certificates in 2026</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" data-count="5" data-suffix="+">5+</div>
+          <div class="stat-label">Projects built</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" data-count="3500" data-comma="true" data-suffix="+">3,500+</div>
+          <div class="stat-label">LinkedIn followers</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2026 Chronological Journey -->
+    <section id="timeline-2026" class="timeline-section reveal">
+      <div class="section-head">
+        <div class="section-title-group">
+          <div class="section-icon">🗓️</div>
+          <div>
+            <h2>2026 Milestone Journey</h2>
+            <p class="section-sub">Click any 2026 milestone to inspect details</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-track" id="timeline-track"></div>
+    </section>
+
+    <!-- Interactive Filter & Search Controls -->
+    <section class="controls-bar reveal" aria-label="Filter Achievements">
+      <div class="controls-top">
+        <div class="search-wrap">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="search-input" placeholder="Search achievements, Google, IBM, IIT Madras, ISRO, Python..." />
+        </div>
+        <div class="toggle-2026" id="toggle-2026" role="button" tabindex="0" aria-pressed="false">
+          <span>✨</span>
+          <span>Highlight 2026 Only</span>
+        </div>
+      </div>
+      <div class="filter-pills" id="filter-pills">
+        <button class="filter-pill active" data-filter="all">All Sections</button>
+        <button class="filter-pill" data-filter="recognition">Competitions &amp; Recognition</button>
+        <button class="filter-pill" data-filter="cyber">Cybersecurity</button>
+        <button class="filter-pill" data-filter="ai">AI &amp; Data</button>
+        <button class="filter-pill" data-filter="global">Sustainability &amp; Global</button>
+        <button class="filter-pill" data-filter="projects">Projects</button>
+        <button class="filter-pill" data-filter="experience">Entrepreneurship &amp; Experience</button>
+        <button class="filter-pill" data-filter="academics">Academics</button>
+      </div>
+    </section>
+
+    <div class="empty-state" id="empty-state">
+      <h3>No matching achievements found</h3>
+      <p class="section-sub" style="margin-bottom: 1rem;">Try clearing your search keyword or turning off the 2026-only filter.</p>
+      <button class="btn-primary" id="reset-filters-btn">Reset Filters</button>
+    </div>
+
+    <!-- Dynamic Portfolio Sections -->
+    <div id="portfolio-container"></div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        Fathima Noora MP
+      </div>
+      <p class="footer-note">Certificates and verification links available on request.</p>
+      <div style="display:flex; gap:0.75rem; flex-wrap:wrap; justify-content:center;">
+        <a href="https://github.com/yoorahazel-ctrl" target="_blank" rel="noopener noreferrer" class="btn-secondary">GitHub Profile ↗</a>
+        <button class="btn-primary" id="footer-verify-btn">Request Certificates</button>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" title="Back to top">↑</button>
+
+  <!-- Detail Modal -->
+  <div class="modal-backdrop" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal">
+      <button class="modal-close" id="close-detail-modal" aria-label="Close modal">✕</button>
+      <div class="badge-row" id="modal-badges"></div>
+      <h3 id="modal-title">Title</h3>
+      <div class="modal-meta" id="modal-meta">Organization</div>
+      <p class="modal-body" id="modal-desc">Description</p>
+      <div class="verification-box" id="modal-extra">
+        <strong>Verification:</strong> Certificate &amp; verification link available on request.
+      </div>
+      <div style="display:flex; gap:0.75rem; flex-wrap:wrap;">
+        <button class="btn-primary" id="modal-request-btn">Request Verification for This</button>
+        <button class="btn-secondary" id="modal-close-btn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Verification Request Modal -->
+  <div class="modal-backdrop" id="verify-modal" role="dialog" aria-modal="true" aria-labelledby="verify-title">
+    <div class="modal">
+      <button class="modal-close" id="close-verify-modal" aria-label="Close verification modal">✕</button>
+      <span class="badge badge-2026">Verification Request</span>
+      <h3 id="verify-title">Request Certificates &amp; Links</h3>
+      <p class="modal-body" style="margin-bottom:0.8rem;">
+        Select or customize a ready-to-send verification request message for Fathima Noora MP's 2026 certificates and credentials.
+      </p>
+      <label for="verify-item-select" style="font-size:0.82rem; font-weight:700; display:block; margin-bottom:0.35rem;">Focus Credential:</label>
+      <select id="verify-item-select" style="width:100%; padding:0.65rem 0.9rem; border-radius:12px; border:1px solid var(--border-strong); background:var(--bg-page); color:var(--text-main); font-family:inherit; font-size:0.88rem;">
+        <option value="All 2026 Certificates &amp; Verification Links">All 2026 Certificates &amp; Verification Links</option>
+      </select>
+      <textarea class="request-preview" id="verify-message" readonly></textarea>
+      <div style="display:flex; gap:0.75rem; flex-wrap:wrap; align-items:center;">
+        <button class="btn-primary" id="copy-verify-btn">📋 Copy Request Message</button>
+        <span id="copy-feedback" style="font-size:0.84rem; font-weight:700; color:var(--accent);"></span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const portfolioData = [
+      {
+        id: "recognition",
+        title: "Competitions & Recognition",
+        icon: "🏆",
+        subtitle: "Awards, scholarships, national competitions, and professional milestones",
+        items: [
+          {
+            title: "2nd Place, Cyber CTF Challenge (Cyber CTF v2)",
+            tag: "Award",
+            org: "IIT Madras BS Degree Program · Paradox · Saavan 26",
+            date: "2026",
+            is2026: true,
+            desc: "Secured 2nd Place in the Cyber CTF v2 Capture The Flag competition hosted under IIT Madras BS Degree Program's Paradox Saavan 26.",
+            categoryLabel: "Competitions & Recognition"
+          },
+          {
+            title: "Whispers from Mars",
+            tag: "Appreciation",
+            org: "IIT Madras BS Degree Program · Paradox · Saavan",
+            date: "2026",
+            is2026: true,
+            desc: "Certificate of Appreciation for a remarkable contribution.",
+            categoryLabel: "Competitions & Recognition"
+          },
+          {
+            title: "NUSRL–CyberPeace Cybersecurity IQ Quiz 2026",
+            tag: "Participation",
+            org: "National University of Study and Research in Law, Ranchi · MyGov",
+            date: "2026",
+            is2026: true,
+            desc: "Participated in the national-level Cybersecurity IQ Quiz 2026 organized by NUSRL Ranchi and CyberPeace on MyGov.",
+            categoryLabel: "Competitions & Recognition"
+          },
+          {
+            title: "Herbalife Scholarship, IIT Madras BS Degree (Data Science and Applications)",
+            tag: "Scholarship",
+            org: "IIT Madras BS Degree · Herbalife",
+            date: "17 Sep 2026",
+            is2026: true,
+            desc: "Selected for a scholarship refunding the qualifier application fee.",
+            categoryLabel: "Competitions & Recognition"
+          },
+          {
+            title: "UNCTAD Supply Chain Innovation Challenge, Riyadh",
+            tag: "Participant",
+            org: "UNCTAD · Riyadh",
+            date: "2026",
+            is2026: true,
+            desc: "Participated in the UNCTAD Supply Chain Innovation Challenge, Riyadh.",
+            categoryLabel: "Competitions & Recognition"
+          },
+          {
+            title: "3,500+ followers on LinkedIn",
+            tag: "Milestone",
+            org: "LinkedIn",
+            date: "2026",
+            is2026: true,
+            desc: "Built an online professional audience.",
+            categoryLabel: "Competitions & Recognition"
+          }
+        ]
+      },
+      {
+        id: "cyber",
+        title: "Cybersecurity",
+        icon: "🛡️",
+        subtitle: "Ethical hacking, vulnerability assessment, cyber safety, and security foundations",
+        items: [
+          {
+            title: "Ethical Hacking: Vulnerability Analysis",
+            tag: "1 h 38 min",
+            org: "LinkedIn Learning",
+            date: "19 Dec 2026",
+            is2026: true,
+            desc: "Ethical hacking; vulnerability assessment and penetration testing (VAPT).",
+            categoryLabel: "Cybersecurity"
+          },
+          {
+            title: "Cyber First Responder",
+            tag: "Awareness Programme",
+            org: "Kerala Police · Cyber Division (CLICK)",
+            date: "2026",
+            is2026: true,
+            desc: "Awareness programme and cyber safety pledge.",
+            categoryLabel: "Cybersecurity"
+          },
+          {
+            title: "Foundations of Cybersecurity",
+            tag: "Course completed",
+            org: "Google · Coursera · 100% complete",
+            date: "2026",
+            is2026: true,
+            desc: "Completed 100% of Google's Foundations of Cybersecurity course on Coursera.",
+            categoryLabel: "Cybersecurity"
+          }
+        ]
+      },
+      {
+        id: "ai",
+        title: "AI & Data",
+        icon: "🤖",
+        subtitle: "Artificial intelligence, machine learning, prompt engineering, and data literacy",
+        items: [
+          {
+            title: "Google AI Professional Certificate",
+            tag: "7 courses",
+            org: "Google · Coursera",
+            date: "May 2026",
+            is2026: true,
+            desc: "Includes AI for Content Creation, Brainstorming and Planning, and Data Analysis.",
+            categoryLabel: "AI & Data"
+          },
+          {
+            title: "AI Fundamentals",
+            tag: "Course completion",
+            org: "Google",
+            date: "2026",
+            is2026: true,
+            desc: "Completed Google's AI Fundamentals training program.",
+            categoryLabel: "AI & Data"
+          },
+          {
+            title: "Data Fundamentals",
+            tag: "Credential",
+            org: "IBM SkillsBuild",
+            date: "25 Jun 2026",
+            is2026: true,
+            desc: "Earned Data Fundamentals certification through IBM SkillsBuild.",
+            categoryLabel: "AI & Data"
+          },
+          {
+            title: "Getting Started with Data",
+            tag: "Credential",
+            org: "IBM SkillsBuild",
+            date: "13 Jun 2026",
+            is2026: true,
+            desc: "Completed Getting Started with Data on IBM SkillsBuild.",
+            categoryLabel: "AI & Data"
+          },
+          {
+            title: "One Million Prompters",
+            tag: "Prompt Engineering",
+            org: "Dubai Future Foundation · Dubai Centre for AI",
+            date: "2026",
+            is2026: true,
+            desc: "Prompt engineering for AI systems.",
+            categoryLabel: "AI & Data"
+          },
+          {
+            title: "Machine Learning Introduction for Everyone",
+            tag: "Course completed",
+            org: "IBM · Coursera · 100% complete",
+            date: "2026",
+            is2026: true,
+            desc: "Completed 100% of IBM's Machine Learning Introduction for Everyone course on Coursera.",
+            categoryLabel: "AI & Data"
+          }
+        ]
+      },
+      {
+        id: "global",
+        title: "Sustainability & Global Learning",
+        icon: "🌍",
+        subtitle: "United Nations certified programs in climate action and gender equality",
+        items: [
+          {
+            title: "Net Zero 101: What, Why and How",
+            tag: "UN Certification",
+            org: "United Nations University (UNU-IAS)",
+            date: "29 Aug 2026",
+            is2026: true,
+            desc: "Completed Net Zero 101: What, Why and How with the United Nations University Institute for the Advanced Study of Sustainability.",
+            categoryLabel: "Sustainability & Global Learning"
+          },
+          {
+            title: "I Know Gender 1-2-3",
+            tag: "UN Certification",
+            org: "UN Women Training Centre",
+            date: "31 Aug 2026",
+            is2026: true,
+            desc: "Completed modules 1, 2, and 3 of I Know Gender with the UN Women Training Centre.",
+            categoryLabel: "Sustainability & Global Learning"
+          }
+        ]
+      },
+      {
+        id: "projects",
+        title: "Projects",
+        icon: "💻",
+        subtitle: "5+ hands-on machine learning, AI, web, and space-tech collaboration projects",
+        hasGithubBanner: true,
+        items: [
+          {
+            title: "Bhartiya Antariksh project",
+            tag: "Collaboration",
+            org: "In collaboration with ISRO",
+            date: "2026",
+            is2026: true,
+            desc: "Space-tech collaboration project developed in collaboration with ISRO.",
+            categoryLabel: "Projects",
+            link: "https://github.com/yoorahazel-ctrl"
+          },
+          {
+            title: "aheadly-ai",
+            tag: "AI Project",
+            org: "GitHub · yoorahazel-ctrl",
+            date: "2026",
+            is2026: true,
+            desc: "AI-focused software project hosted on GitHub.",
+            categoryLabel: "Projects",
+            link: "https://github.com/yoorahazel-ctrl"
+          },
+          {
+            title: "Breast Cancer Prediction",
+            tag: "Machine Learning",
+            org: "GitHub · yoorahazel-ctrl",
+            date: "2026",
+            is2026: true,
+            desc: "Predictive machine learning classification project for breast cancer detection.",
+            categoryLabel: "Projects",
+            link: "https://github.com/yoorahazel-ctrl"
+          },
+          {
+            title: "Spam Email Classifier",
+            tag: "NLP / ML",
+            org: "GitHub · yoorahazel-ctrl",
+            date: "2026",
+            is2026: true,
+            desc: "Automated spam email classification model using machine learning techniques.",
+            categoryLabel: "Projects",
+            link: "https://github.com/yoorahazel-ctrl"
+          },
+          {
+            title: "Sentiment Analysis",
+            tag: "NLP",
+            org: "GitHub · yoorahazel-ctrl",
+            date: "2026",
+            is2026: true,
+            desc: "Natural language processing project analyzing text sentiment.",
+            categoryLabel: "Projects",
+            link: "https://github.com/yoorahazel-ctrl"
+          },
+          {
+            title: "one-step",
+            tag: "Development",
+            org: "GitHub · yoorahazel-ctrl",
+            date: "2026",
+            is2026: true,
+            desc: "Open-source project available on GitHub.",
+            categoryLabel: "Projects",
+            link: "https://github.com/yoorahazel-ctrl"
+          },
+          {
+            title: "Basic Web Project",
+            tag: "Web Dev",
+            org: "GitHub · yoorahazel-ctrl",
+            date: "2026",
+            is2026: true,
+            desc: "Foundational web development project published on GitHub.",
+            categoryLabel: "Projects",
+            link: "https://github.com/yoorahazel-ctrl"
+          }
+        ]
+      },
+      {
+        id: "experience",
+        title: "Entrepreneurship & Experience",
+        icon: "💼",
+        subtitle: "Venture co-founding, social media leadership, and academic tutoring",
+        items: [
+          {
+            title: "Tutor, Lifery Wellbeing Solutions Pvt. Ltd.",
+            tag: "Experience",
+            org: "Wayanad, Kerala",
+            date: "22 Jun – 4 Aug 2026",
+            is2026: true,
+            desc: "Taught mathematics and physics to high school students. Described in the experience letter as sincere, competent and professional.",
+            categoryLabel: "Entrepreneurship & Experience"
+          },
+          {
+            title: "Co-founder, abaya brand",
+            tag: "Entrepreneurship",
+            org: "Founded with my brother",
+            date: "Ongoing",
+            is2026: false,
+            desc: "Founded with my brother. Handle the brand’s social media.",
+            categoryLabel: "Entrepreneurship & Experience"
+          },
+          {
+            title: "English Tutor, Appolos English School",
+            tag: "Teaching",
+            org: "Calicut, Kerala",
+            date: "Experience",
+            is2026: false,
+            desc: "Taught English at Appolos English School in Calicut, Kerala.",
+            categoryLabel: "Entrepreneurship & Experience"
+          }
+        ]
+      },
+      {
+        id: "academics",
+        title: "Academics",
+        icon: "🎓",
+        subtitle: "Standardized test scores and university foundational coursework",
+        items: [
+          {
+            title: "SAT: 1320 overall, 720 in Math",
+            tag: "Test Score",
+            org: "First attempt, no coaching",
+            date: "Academic",
+            is2026: false,
+            desc: "Achieved 1320 overall with 720 in Math on the first attempt without coaching.",
+            categoryLabel: "Academics"
+          },
+          {
+            title: "IELTS: Band 7",
+            tag: "English Proficiency",
+            org: "Listening: 8.5",
+            date: "Academic",
+            is2026: false,
+            desc: "Achieved IELTS Band 7 overall with 8.5 in Listening.",
+            categoryLabel: "Academics"
+          },
+          {
+            title: "Introduction to Calculus",
+            tag: "Course completed",
+            org: "University of Sydney · Coursera",
+            date: "Coursework",
+            is2026: false,
+            desc: "Completed Introduction to Calculus offered by the University of Sydney on Coursera.",
+            categoryLabel: "Academics"
+          },
+          {
+            title: "An Intuitive Introduction to Probability",
+            tag: "Course completed",
+            org: "University of Zurich · Coursera",
+            date: "Coursework",
+            is2026: false,
+            desc: "Completed An Intuitive Introduction to Probability offered by the University of Zurich on Coursera.",
+            categoryLabel: "Academics"
+          },
+          {
+            title: "Computational Thinking for Problem Solving",
+            tag: "Course completed",
+            org: "University of Pennsylvania · Coursera",
+            date: "Coursework",
+            is2026: false,
+            desc: "Completed Computational Thinking for Problem Solving offered by the University of Pennsylvania on Coursera.",
+            categoryLabel: "Academics"
+          },
+          {
+            title: "Programming for Everybody (Getting Started with Python)",
+            tag: "Course completed",
+            org: "University of Michigan · Coursera",
+            date: "Coursework",
+            is2026: false,
+            desc: "Completed Programming for Everybody (Getting Started with Python) offered by the University of Michigan on Coursera.",
+            categoryLabel: "Academics"
+          }
+        ]
+      }
+    ];
+
+    const dated2026Milestones = [
+      { month: "May 2026", title: "Google AI Professional Certificate", org: "Google · Coursera (7 courses)", category: "AI & Data", desc: "Includes AI for Content Creation, Brainstorming and Planning, and Data Analysis." },
+      { month: "13 Jun 2026", title: "Getting Started with Data", org: "IBM SkillsBuild", category: "AI & Data", desc: "Foundational data credential earned through IBM SkillsBuild." },
+      { month: "22 Jun – 4 Aug 2026", title: "Tutor, Lifery Wellbeing Solutions", org: "Wayanad, Kerala", category: "Experience", desc: "Taught mathematics and physics to high school students. Described in the experience letter as sincere, competent and professional." },
+      { month: "25 Jun 2026", title: "Data Fundamentals", org: "IBM SkillsBuild", category: "AI & Data", desc: "Earned Data Fundamentals certification via IBM SkillsBuild." },
+      { month: "29 Aug 2026", title: "Net Zero 101: What, Why and How", org: "United Nations University (UNU-IAS)", category: "Global Learning", desc: "UN sustainability certification on net zero transition." },
+      { month: "31 Aug 2026", title: "I Know Gender 1-2-3", org: "UN Women Training Centre", category: "Global Learning", desc: "Completed gender equality curriculum modules 1–3." },
+      { month: "17 Sep 2026", title: "Herbalife Scholarship (IIT Madras BS)", org: "Data Science & Applications", category: "Scholarship", desc: "Selected for a scholarship refunding the qualifier application fee." },
+      { month: "19 Dec 2026", title: "Ethical Hacking: Vulnerability Analysis", org: "LinkedIn Learning · 1 h 38 min", category: "Cybersecurity", desc: "Ethical hacking; vulnerability assessment and penetration testing (VAPT)." }
+    ];
+
+    // Render 2026 Timeline
+    const timelineTrack = document.getElementById("timeline-track");
+    dated2026Milestones.forEach((m) => {
+      const node = document.createElement("div");
+      node.className = "timeline-node";
+      node.innerHTML = `
+        <div class="timeline-month">${m.month}</div>
+        <h4>${m.title}</h4>
+        <p>${m.org}</p>
+      `;
+      node.addEventListener("click", () => {
+        openDetailModal({
+          title: m.title,
+          org: m.org,
+          date: m.month,
+          tag: m.category,
+          is2026: true,
+          desc: m.desc
+        });
+      });
+      timelineTrack.appendChild(node);
+    });
+
+    // State
+    let activeCategory = "all";
+    let only2026 = false;
+    let searchQuery = "";
+
+    const portfolioContainer = document.getElementById("portfolio-container");
+    const emptyState = document.getElementById("empty-state");
+
+    function renderPortfolio() {
+      portfolioContainer.innerHTML = "";
+      let totalVisibleCards = 0;
+
+      portfolioData.forEach((section) => {
+        if (activeCategory !== "all" && activeCategory !== section.id) return;
+
+        const filteredItems = section.items.filter((item) => {
+          if (only2026 && !item.is2026) return false;
+          if (!searchQuery) return true;
+          const haystack = `${item.title} ${item.org} ${item.desc} ${item.tag} ${item.date} ${section.title}`.toLowerCase();
+          return haystack.includes(searchQuery.toLowerCase());
+        });
+
+        if (filteredItems.length === 0) return;
+
+        totalVisibleCards += filteredItems.length;
+
+        const secEl = document.createElement("section");
+        secEl.className = "category-section";
+        secEl.id = section.id;
+
+        let githubBannerHtml = "";
+        if (section.hasGithubBanner) {
+          githubBannerHtml = `
+            <div class="github-banner">
+              <p>💻 <strong>5+ projects on GitHub</strong> — AI, Machine Learning, Web &amp; ISRO Collaboration</p>
+              <a href="https://github.com/yoorahazel-ctrl" target="_blank" rel="noopener noreferrer" class="github-link">
+                github.com/yoorahazel-ctrl ↗
+              </a>
+            </div>
+          `;
+        }
+
+        secEl.innerHTML = `
+          <div class="section-head">
+            <div class="section-title-group">
+              <div class="section-icon">${section.icon}</div>
+              <div>
+                <h2>${section.title}</h2>
+                <p class="section-sub">${section.subtitle}</p>
+              </div>
+            </div>
+            <span class="badge">${filteredItems.length} item${filteredItems.length > 1 ? "s" : ""}</span>
+          </div>
+          ${githubBannerHtml}
+          <div class="cards-grid"></div>
+        `;
+
+        const grid = secEl.querySelector(".cards-grid");
+
+        filteredItems.forEach((item) => {
+          const card = document.createElement("article");
+          card.className = `card ${item.is2026 ? "is-2026" : ""}`;
+          card.innerHTML = `
+            <div>
+              <div class="card-top">
+                <div class="badge-row">
+                  ${item.is2026 ? `<span class="badge badge-2026">${item.date === "2026" ? "2026" : item.date}</span>` : `<span class="badge">${item.date}</span>`}
+                  <span class="badge">${item.tag}</span>
+                </div>
+              </div>
+              <h3 style="margin-top:0.7rem;">${item.title}</h3>
+              <div class="card-org" style="margin-top:0.25rem;">${item.org}</div>
+              <p class="card-desc" style="margin-top:0.55rem;">${item.desc}</p>
+            </div>
+            <div class="card-footer">
+              <span>${section.title}</span>
+              <span class="card-action">View details →</span>
+            </div>
+          `;
+          card.addEventListener("click", () => openDetailModal(item));
+          grid.appendChild(card);
+        });
+
+        portfolioContainer.appendChild(secEl);
+      });
+
+      emptyState.style.display = totalVisibleCards === 0 ? "block" : "none";
+    }
+
+    // Filter Pill Events
+    document.getElementById("filter-pills").addEventListener("click", (e) => {
+      if (!e.target.classList.contains("filter-pill")) return;
+      document.querySelectorAll(".filter-pill").forEach((btn) => btn.classList.remove("active"));
+      e.target.classList.add("active");
+      activeCategory = e.target.dataset.filter;
+      renderPortfolio();
+    });
+
+    // Search Event
+    const searchInput = document.getElementById("search-input");
+    searchInput.addEventListener("input", (e) => {
+      searchQuery = e.target.value.trim();
+      renderPortfolio();
+    });
+
+    // Toggle 2026 Only
+    const toggle2026 = document.getElementById("toggle-2026");
+    function handleToggle2026() {
+      only2026 = !only2026;
+      toggle2026.classList.toggle("active", only2026);
+      toggle2026.setAttribute("aria-pressed", String(only2026));
+      renderPortfolio();
+    }
+    toggle2026.addEventListener("click", handleToggle2026);
+    toggle2026.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        handleToggle2026();
+      }
+    });
+
+    // Reset Filters
+    document.getElementById("reset-filters-btn").addEventListener("click", () => {
+      activeCategory = "all";
+      only2026 = false;
+      searchQuery = "";
+      searchInput.value = "";
+      toggle2026.classList.remove("active");
+      document.querySelectorAll(".filter-pill").forEach((b) => b.classList.remove("active"));
+      document.querySelector('.filter-pill[data-filter="all"]').classList.add("active");
+      renderPortfolio();
+    });
+
+    // Detail Modal
+    const detailModal = document.getElementById("detail-modal");
+    const modalBadges = document.getElementById("modal-badges");
+    const modalTitle = document.getElementById("modal-title");
+    const modalMeta = document.getElementById("modal-meta");
+    const modalDesc = document.getElementById("modal-desc");
+    const modalExtra = document.getElementById("modal-extra");
+    let currentModalItemTitle = "";
+
+    function openDetailModal(item) {
+      currentModalItemTitle = item.title;
+      modalBadges.innerHTML = `
+        ${item.is2026 ? `<span class="badge badge-2026">${item.date}</span>` : `<span class="badge">${item.date}</span>`}
+        <span class="badge">${item.tag}</span>
+      `;
+      modalTitle.textContent = item.title;
+      modalMeta.textContent = item.org;
+      modalDesc.textContent = item.desc;
+      modalExtra.innerHTML = item.link
+        ? `<strong>Repository:</strong> <a href="${item.link}" target="_blank" rel="noopener noreferrer" style="color:var(--accent); font-weight:700;">${item.link} ↗</a>`
+        : `<strong>Verification:</strong> Certificates and verification links available on request.`;
+      detailModal.classList.add("open");
+    }
+
+    function closeDetailModal() {
+      detailModal.classList.remove("open");
+    }
+
+    document.getElementById("close-detail-modal").addEventListener("click", closeDetailModal);
+    document.getElementById("modal-close-btn").addEventListener("click", closeDetailModal);
+    detailModal.addEventListener("click", (e) => {
+      if (e.target === detailModal) closeDetailModal();
+    });
+
+    // Verification Modal
+    const verifyModal = document.getElementById("verify-modal");
+    const verifySelect = document.getElementById("verify-item-select");
+    const verifyMessage = document.getElementById("verify-message");
+    const copyFeedback = document.getElementById("copy-feedback");
+
+    // Populate select options
+    portfolioData.forEach((sec) => {
+      sec.items.forEach((item) => {
+        const opt = document.createElement("option");
+        opt.value = `${item.title} (${item.org})`;
+        opt.textContent = `${item.is2026 ? "[2026] " : ""}${item.title}`;
+        verifySelect.appendChild(opt);
+      });
+    });
+
+    function updateVerifyMessage() {
+      const selected = verifySelect.value;
+      verifyMessage.value =
+        `Hi Fathima Noora MP,\n\nI viewed your 2026 Achievements & Certifications portfolio and would like to request the certificate / verification link for:\n• ${selected}\n\nThank you!`;
+    }
+
+    function openVerifyModal(preselectTitle = null) {
+      if (preselectTitle) {
+        const matchingOption = Array.from(verifySelect.options).find((o) =>
+          o.textContent.includes(preselectTitle)
+        );
+        if (matchingOption) verifySelect.value = matchingOption.value;
+      }
+      updateVerifyMessage();
+      copyFeedback.textContent = "";
+      verifyModal.classList.add("open");
+    }
+
+    verifySelect.addEventListener("change", updateVerifyMessage);
+
+    document.getElementById("open-verify-btn").addEventListener("click", () => openVerifyModal());
+    document.getElementById("footer-verify-btn").addEventListener("click", () => openVerifyModal());
+    document.getElementById("modal-request-btn").addEventListener("click", () => {
+      closeDetailModal();
+      openVerifyModal(currentModalItemTitle);
+    });
+
+    document.getElementById("close-verify-modal").addEventListener("click", () => {
+      verifyModal.classList.remove("open");
+    });
+    verifyModal.addEventListener("click", (e) => {
+      if (e.target === verifyModal) verifyModal.classList.remove("open");
+    });
+
+    document.getElementById("copy-verify-btn").addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(verifyMessage.value);
+        copyFeedback.textContent = "✓ Copied to clipboard!";
+      } catch {
+        verifyMessage.select();
+        document.execCommand("copy");
+        copyFeedback.textContent = "✓ Copied!";
+      }
+    });
+
+    // Theme Switcher (Blush Light vs Velvet Dark Pink)
+    const themeToggle = document.getElementById("theme-toggle");
+    const themeIcon = document.getElementById("theme-icon");
+    const themeLabel = document.getElementById("theme-label");
+
+    themeToggle.addEventListener("click", () => {
+      const current = document.documentElement.getAttribute("data-theme");
+      const next = current === "light" ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", next);
+      themeIcon.textContent = next === "dark" ? "🌸" : "🌙";
+      themeLabel.textContent = next === "dark" ? "Blush" : "Velvet";
+    });
+
+    // Mobile Menu
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("open");
+    });
+    navLinks.querySelectorAll("a").forEach((a) => {
+      a.addEventListener("click", () => navLinks.classList.remove("open"));
+    });
+
+    // Scroll Progress & Back to Top
+    const scrollProgress = document.getElementById("scroll-progress");
+    const backToTop = document.getElementById("back-to-top");
+
+    window.addEventListener("scroll", () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      scrollProgress.style.width = `${progress}%`;
+      backToTop.classList.toggle("visible", scrollTop > 400);
+    });
+
+    backToTop.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    // Animated Counters + Reveal on Scroll
+    function animateValue(el) {
+      if (el.dataset.animated) return;
+      el.dataset.animated = "true";
+
+      if (el.dataset.decimal) {
+        const target = parseFloat(el.dataset.decimal);
+        let start = 0;
+        const duration = 900;
+        const startTime = performance.now();
+        function step(now) {
+          const p = Math.min((now - startTime) / duration, 1);
+          el.textContent = (start + (target - start) * p).toFixed(1);
+          if (p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+        return;
+      }
+
+      const target = parseInt(el.dataset.count, 10);
+      const suffix = el.dataset.suffix || "";
+      const useComma = el.dataset.comma === "true";
+      const duration = 1000;
+      const startTime = performance.now();
+
+      function step(now) {
+        const p = Math.min((now - startTime) / duration, 1);
+        const eased = 1 - Math.pow(1 - p, 3);
+        const val = Math.round(target * eased);
+        el.textContent = (useComma ? val.toLocaleString() : val) + suffix;
+        if (p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("in-view");
+            entry.target.querySelectorAll(".stat-value").forEach(animateValue);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+
+    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+
+    // Escape closes modals
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeDetailModal();
+        verifyModal.classList.remove("open");
+      }
+    });
+
+    // Initial render
+    renderPortfolio();
+  </script>
+</body>
+</html>
